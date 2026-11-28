@@ -55,8 +55,8 @@ import java.util.Optional;
  */
 @InterfaceAudience.Public
 public class ConsumerRecord<K, V> {
-    public static final long NO_TIMESTAMP = RecordBatch.NO_TIMESTAMP;
-    public static final int NULL_SIZE = -1;
+    public static final long NO_TIMESTAMP = RecordBatch.NO_TIMESTAMP; // 没有时间戳
+    public static final int NULL_SIZE = -1; 
 
     private final String topic;
     private final int partition;
